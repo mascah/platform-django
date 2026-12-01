@@ -13,25 +13,25 @@
     "typecheck": "astro check && tsc --noEmit"
   },
   "dependencies": {
-    "@astrojs/check": "^0.9.10",
+    "@astrojs/check": "^0.9.12",
     "@astrojs/react": "^6.0.2",
     "@workspace/ui": "workspace:*",
-    "astro": "^7.1.6",
-    "lucide-react": "^1.28.0",
-    "posthog-js": "^1.409.5",
-    "react": "^19.2.8",
-    "react-dom": "^19.2.8"
+    "astro": "^7.4.13",
+    "lucide-react": "^1.83.0",
+    "posthog-js": "^1.455.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   },
   "devDependencies": {
-    "@tailwindcss/vite": "^4.3.3",
-    "@types/node": "^26.1.2",
-    "@types/react": "^19.2.18",
-    "@types/react-dom": "^19.2.4",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
     "@workspace/eslint-config": "workspace:*",
     "@workspace/prettier-config": "workspace:*",
     "@workspace/typescript-config": "workspace:*",
-    "eslint": "^10.9.1",
-    "tailwindcss": "^4.3.3",
+    "eslint": "^10.16.0",
+    "tailwindcss": "^4.3.5",
     "typescript": "^6.0.3"
   },
   "prettier": "@workspace/prettier-config"
