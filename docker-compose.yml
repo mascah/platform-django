@@ -20,7 +20,7 @@ volumes:
 
 services:
   postgres:
-    image: docker.io/postgres:18
+    image: docker.io/postgres:19
     restart: unless-stopped
     volumes:
       - postgres_data:/var/lib/postgresql
